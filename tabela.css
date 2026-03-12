@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table {width: 100%;
+    height: 100vh;
+    margin: auto;
+    
+    }
+    
+ .border { border: solid;
+text-align: center;}
+
+ td{
+    width: 5%;
+    height: 8vh;
+ }
+ 
+h2{
+    font-family: "Open Sans", sans-serif;
+}
+
+.vazio{
+height: 6vh;
+}
+.nao-metais{
+    background-color: #000000;
+}
+.gases-nobres{
+    background-color:#4f79c9;
+}
+.metais-alcalinos{
+    background-color: #d72626;
+}
+.metais-alcalino-terrosos{
+    background-color: #e6e23c;
+}
+.semimetais{
+    background-color: aqua;
+}
+.halogenios{
+    background-color: cadetblue;
+}
+.outros-metais{
+    background-color: coral;
+}
+.metais-transicao{
+    background-color:darkolivegreen;
+}
+.lantanideos{
+    background-color: deepskyblue;
+}
+.actinideos{
+    background-color: rgb(255, 0, 0);
+}
+.legenda{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:15px;
+    font-size:14px;
+  }
+  
+  .item{
+    display:flex;
+    align-items:center;
+  }
+  
+  .box{
+    width:14px;
+    height:14px;
+    margin-right:6px;
+    border:1px solid #000;
+  }
+  
+  
+  .nao-metais{background:#8cffae;}
+  .gases-nobres{background:#4f79c9;}
+  .metais-alcalinos{background:#00ff22;}
+  .metais-alcalino-terrosos{background:#ffaef8;}
+  .semimetais{background:aqua;}
+  .halogenios{background:rgb(255, 255, 255);}
+  .outros-metais{background: rgb(255, 0, 149)}
+  .metais-transicao{background: rgb(195, 0, 255)}
+  .lantanideos{background:rgb(255, 255, 255);}
+  .actinideos{background:grey;
+  };
